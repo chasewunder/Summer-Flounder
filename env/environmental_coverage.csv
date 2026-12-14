@@ -1,0 +1,4 @@
+"location","temperature_days","temperature_missing","salinity_days","salinity_missing"
+"Estuary",384,12,373,23
+"Ocean (20 m)",384,12,396,0
+"Ocean (45 m)",364,32,396,0
