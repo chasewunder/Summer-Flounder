@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+results/
+cache_rebuilt/
+formatting_audit/
+*_rebuilt.csv

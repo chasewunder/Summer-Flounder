@@ -1,0 +1,1 @@
+Archived 2,000-replicate bootstrap summaries and original manifest. Do not edit these files. compatible_analysis.md5 identifies the refactored analysis script authorized to reuse this archive. Full mode writes a separate cache_rebuilt directory.
