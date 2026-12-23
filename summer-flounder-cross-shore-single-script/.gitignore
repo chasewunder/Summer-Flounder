@@ -1,0 +1,20 @@
+# R session artifacts
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+# Authentication and credentials
+.Renviron
+.env
+.env.*
+.httr-oauth
+.git-credentials
+.netrc
+*.pem
+*.key
+# Temporary operating system files
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+~$*
