@@ -1,4 +1,4 @@
-# Summer flounder migration — reproducibility
+# Summer flounder Emigration / Immigration Analysis
 
 Download and extract this repository from GitHub. Set the R working directory to the extracted folder containing the two scripts.
 
