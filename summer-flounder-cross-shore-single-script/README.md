@@ -1,4 +1,4 @@
-# Summer flounder cross-shore distribution
+# Summer flounder distance from shore analysis
 
 Workflow for seasonal associations between observed cross-shore distribution and environmental conditions during emigration (June 1–December 31, 2024) and immigration (January 1–July 1, 2025).
 
